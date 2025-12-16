@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="Somali History, Somalia Biography, Somali Business Profiles, Somali Politicians, Mogadishu History, Somalia Archives, Somali Digital Archivist" />
+    <title>Somali Digital Archivist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Merriweather', 'serif'],
+            },
+            colors: {
+              brand: {
+                50: '#f9f8f6', // Paper-like
+                100: '#efece6',
+                200: '#e3dfd6',
+                500: '#8c8070',
+                700: '#5a5246',
+                800: '#4a4238',
+                900: '#2d2923', // Ink-like
+              }
+            },
+            backgroundImage: {
+              'paper-pattern': "radial-gradient(#8c8070 0.5px, transparent 0.5px)"
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .bg-paper-texture {
+        background-color: #f9f8f6;
+        background-image: radial-gradient(#d1ccc0 1px, transparent 1px);
+        background-size: 24px 24px;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react-markdown": "https://aistudiocdn.com/react-markdown@^10.1.0",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
+    "remark-gfm": "https://aistudiocdn.com/remark-gfm@^4.0.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-paper-texture text-brand-900 min-h-screen">
+    <div id="root"></div>
+  </body>
+</html>
